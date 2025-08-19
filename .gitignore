@@ -1,0 +1,41 @@
+
+# Visual Studio cache files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+Debug/
+Release/
+
+# Visual Studio Code settings
+.vscode/
+
+# Logs
+*.log
+
+# Other temporary files
+*.tmp
+*.cache
+*.config
+*.dbmdl
+*.jfm
+
+# User-specific files
+*.rsuser
+*.aps
+*.ncb
+*.opendb
+*.tgz
+
+# NuGet packages
+*.nupkg
+packages/
+*.snupkg
+
+# Others
+TestResult*/
